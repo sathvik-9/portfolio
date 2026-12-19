@@ -36,7 +36,7 @@ export const projects = [
     description:
       "A full-stack application for organizing job applications, tracking progress and managing records through REST APIs.",
     stack: ["Spring Boot", "React", "PostgreSQL", "Docker"],
-    url: "",
+    url: "https://github.com/sathvik-9/job-application-tracker",
   },
   {
     title: "AI Fraud Detection",
@@ -63,7 +63,7 @@ export const projects = [
     description:
       "A REST-based service for creating compact URLs and redirecting visitors to their original destinations.",
     stack: ["Java", "Spring Boot", "Maven"],
-    url: "",
+    url: "https://github.com/sathvik-9/Url_Shortener",
   },
   {
     title: "PubMed Research CLI",
@@ -81,6 +81,6 @@ export const projects = [
     description:
       "Contributions to markdown media handling in FriendChise and dashboard loading states in Stellar PayChain.",
     stack: ["TypeScript", "React", "TipTap", "Git"],
-    url: "",
+    url: "https://github.com/IvanTran-2001/IvanTran-2001",
   },
 ];
